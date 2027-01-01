@@ -1,0 +1,11 @@
+<!-- Add these keys inside the main <dict> in Info.plist. -->
+<key>NSMicrophoneUsageDescription</key>
+<string>Within Recorder uses the microphone so Daniel can record a voice journal while walking.</string>
+<key>UIBackgroundModes</key>
+<array>
+    <string>audio</string>
+</array>
+<key>UIFileSharingEnabled</key>
+<true/>
+<key>LSSupportsOpeningDocumentsInPlace</key>
+<true/>
